@@ -6,7 +6,11 @@
 
 &nbsp;
 
-> *«My gambit, my precious, my legacy»*
+> *My gambit, my precious, my legacy*
+
+&nbsp;
+
+> *«Are you not entertained?»*
 
 <br><br><br><br><br><br>
 

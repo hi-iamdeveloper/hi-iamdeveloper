@@ -6,7 +6,7 @@
 
 &nbsp;
 
-> *My gambit, my precious, my legacy*
+> *«My gambit, my precious, my legacy»*
 
 <br><br><br><br><br><br>
 

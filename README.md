@@ -2,7 +2,11 @@
 
 <br><br><br><br><br><br>
 
-### *«He sacrifices... the rook»*
+> *«He sacrifices... the rook»*
+
+&nbsp;
+
+> *My gambit, my precious, my legacy*
 
 <br><br><br><br><br><br>
 

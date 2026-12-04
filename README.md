@@ -14,7 +14,7 @@
 
 <br><br>
 
-🥇 **[AI Game Jam 2026](https://example.com)** в составе команды TRITON
+🥇 **[AI Game Jam 2026](https://t.me/open_college_official/4054)** в составе команды TRITON
 
 <br><br><br><br><br><br>
 

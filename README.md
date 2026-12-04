@@ -12,6 +12,10 @@
 
 > *«Are you not entertained?»*
 
+&nbsp;
+
+> *«Winner — AI Game Jam 2026»*
+
 <br><br><br><br><br><br>
 
 </div>

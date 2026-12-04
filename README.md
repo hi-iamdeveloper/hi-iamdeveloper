@@ -12,10 +12,10 @@
 
 > *«Are you not entertained?»*
 
-&nbsp;
+<br><br>
+
+> 🥇 **Winner — AI Game Jam 2026**
 
 <br><br><br><br><br><br>
-
-> **🥇 AI Game Jam 2026 в составе команды TRITON**
 
 </div>

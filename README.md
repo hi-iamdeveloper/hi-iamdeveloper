@@ -14,7 +14,7 @@
 
 <br><br>
 
-🥇 **Winner — AI Game Jam 2026 в составе команды TRITON**
+🥇 **AI Game Jam 2026 в составе команды TRITON**
 
 <br><br><br><br><br><br>
 

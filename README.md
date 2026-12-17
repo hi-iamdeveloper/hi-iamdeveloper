@@ -14,13 +14,7 @@
 
 <br><br>
 
-🥇 **[AI Game Jam 2026](https://t.me/open_college_official/4054) в составе команды TRITON**
-
-<br>
-
-   **[Codeforces](https://codeforces.com/profile/hi_iamdeveloper)**
-   <br>
-   **[Codewars](https://codeforces.com/profile/hi_iamdeveloper) - 6 kyu**
+🥇 **[MCOC Game Jam 2026](https://t.me/open_college_official/4054) в составе команды TRITON**
 
 <br><br><br><br><br><br>
 

@@ -18,7 +18,7 @@
 
 <br>
 
-🥇 **[AI Game Jam 2026](https://t.me/open_college_official/4054) в составе команды TRITON**
+   **[Codeforces](https://codeforces.com/profile/hi_iamdeveloper)**
 
 <br><br><br><br><br><br>
 
